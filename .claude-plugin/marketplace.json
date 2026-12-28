@@ -1,0 +1,11 @@
+{
+  "name": "shorts-animados",
+  "owner": { "name": "bernardoazevedo933-collab" },
+  "plugins": [
+    {
+      "name": "cartoon-3d-short",
+      "source": "./",
+      "description": "Shorts verticais animados em estilo cartoon 3D"
+    }
+  ]
+}
